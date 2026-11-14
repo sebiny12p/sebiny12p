@@ -22,7 +22,7 @@
 | Project | Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **Sebio** | Unity, C#, Windows & Android | Commercial 2D platformer with local co-op & two story paths | [Steam](https://store.steampowered.com/app/3189190/Sebio/) · [Trailer](https://youtu.be/CZwlIhsXjdo) |
-| **Playfinder** | Node.js, Express, SQLite, Gemini API, SSE | 20k+ title cross-platform library aggregator (9 platforms), CIR deduplication, AI quests & real-time chat | [Live Site](https://playfinder.club) |
+| **Playfinder** | Node.js, Express, SQLite, Gemini API, SSE | 20k+ title cross-platform library aggregator (9 platforms), CIR deduplication, AI quests & SSE arcade | [Live Site](https://playfinder.club) |
 | **Ratchet & Clank: Railfinity** | C++20, Raylib 5.0, Android NDK | 120 Hz fixed-timestep, zero-allocation pools, 3D rail platformer | [Repo](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity) · [Releases](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity/releases) |
 | **Destiny: The Flappy Ghost** | C++20, Raylib 5.0, Android NDK | 8 shuffled biomes, PCG32 PRNG, 6 subclasses, boss fights | [Repo](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost) · [Releases](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost/releases) |
 | **Scrolls of Agora** | PostgreSQL 17, FastAPI, Docker | Multi-hub orderbook, `SELECT ... FOR UPDATE` concurrency, double-entry ledger | [Repo](https://github.com/sebiny12p/Scrolls-of-Agora) |
