@@ -23,8 +23,8 @@
 | :--- | :--- | :--- | :--- |
 | **Sebio** | Unity, C#, Windows & Android | Commercial 2D platformer with local co-op & two story paths | [Steam](https://store.steampowered.com/app/3189190/Sebio/) · [Trailer](https://youtu.be/CZwlIhsXjdo) |
 | **Playfinder** | Node.js, Express, SQLite, Gemini API, SSE | 20k+ title cross-platform library aggregator (9 platforms), CIR deduplication, AI quests & SSE arcade | [Live Site](https://playfinder.club) |
-| **Ratchet & Clank: Railfinity** | C++20, Raylib 5.0, GLSL, Android NDK | `120 Hz` zero-alloc pools, custom GLSL ES shaders, 8 sectors, 3D Wardrobe | [Repo](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity) · [v1.0](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity/releases/tag/v1.0) |
-| **Destiny: The Flappy Ghost** | C++20, Raylib 5.0, Android NDK | `120 Hz` deterministic `PCG32`, 8 biomes, 6 subclasses, Raid Bosses | [Repo](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost) · [v1.0](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost/releases/tag/v1.0) |
+| **Ratchet & Clank: Railfinity** | C++20, Raylib 5.0, GLSL, WASM, NDK | `120 Hz` zero-alloc pools, custom GLSL ES shaders, 8 sectors, 3D Wardrobe | [**▶ Play**](https://sebiny12p.github.io/Portfolio/play/railfinity/) · [Repo](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity) · [v1.0](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity/releases/tag/v1.0) |
+| **Destiny: The Flappy Ghost** | C++20, Raylib 5.0, WASM, Android NDK | `120 Hz` deterministic `PCG32`, 8 biomes, 6 subclasses, Raid Bosses | [**▶ Play**](https://sebiny12p.github.io/Portfolio/play/flappy-ghost/) · [Repo](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost) · [v1.0](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost/releases/tag/v1.0) |
 | **Scrolls of Agora** | PostgreSQL 17, FastAPI, Docker | Multi-hub orderbook, `SELECT ... FOR UPDATE` concurrency, double-entry ledger | [Repo](https://github.com/sebiny12p/Scrolls-of-Agora) |
 | **The Assembly of Pongs** | 32-bit RISC Assembly (SCAT) | Pure assembly Pong with MMIO input & 80×60 VRAM delta-rendering | [Repo](https://github.com/sebiny12p/The-Assembly-of-Pongs) |
 
