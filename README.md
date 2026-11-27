@@ -1,6 +1,6 @@
 # Hi, I'm Sebastian Paris (`@sebiny12p`)
 
-2nd-year B.Sc. Computer Engineering student at **Politehnica University of Bucharest** (English-taught track) & **Erasmus+ / INRIA** research exchange student. I build games, real-time **C++20** simulations, and backend/web systems under **Sebiny Labs**.
+B.Sc. Computer Engineering student at **Politehnica University of Bucharest** (English-taught track) and indie developer behind **Sebiny Labs**. I build commercial and arcade games, real-time **C++20** simulations, and full-stack web software.
 
 - **Live Portfolio Website:** [sebiny12p.github.io/Portfolio](https://sebiny12p.github.io/Portfolio/) · [Portfolio Repo](https://github.com/sebiny12p/Portfolio)
 - **Shipped Commercial Game:** *Sebio* on [Steam](https://store.steampowered.com/app/3189190/Sebio/) · [itch.io](https://sebastian12p.itch.io/sebio/) · [Trailer](https://youtu.be/CZwlIhsXjdo)
