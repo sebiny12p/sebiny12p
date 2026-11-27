@@ -26,7 +26,7 @@
 | **Ratchet & Clank: Railfinity** | C++20, Raylib 5.0, GLSL, WASM, NDK | `120 Hz` zero-alloc pools, custom GLSL ES shaders, 8 sectors, 3D Wardrobe | [**▶ Play**](https://sebiny12p.github.io/Portfolio/play/railfinity/) · [Arch](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity/blob/main/ARCHITECTURE.md) · [Repo](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity) · [v1.0](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity/releases/tag/v1.0) |
 | **Destiny: The Flappy Ghost** | C++20, Raylib 5.0, WASM, Android NDK | `120 Hz` deterministic `PCG32`, 8 biomes, 6 subclasses, Raid Bosses | [**▶ Play**](https://sebiny12p.github.io/Portfolio/play/flappy-ghost/) · [Arch](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost/blob/main/ARCHITECTURE.md) · [Repo](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost) · [v1.0](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost/releases/tag/v1.0) |
 | **Scrolls of Agora** | PostgreSQL 17, FastAPI, Docker | Multi-hub orderbook, `SELECT ... FOR UPDATE` concurrency, double-entry ledger | [Repo](https://github.com/sebiny12p/Scrolls-of-Agora) |
-| **The Assembly of Pongs** | 32-bit RISC Assembly (SCAT) | Pure assembly Pong with MMIO input & 80×60 VRAM delta-rendering | [Repo](https://github.com/sebiny12p/The-Assembly-of-Pongs) |
+| **The Assembly of Pongs** | 32-bit RISC Assembly (SCAT) | Pure assembly Pong with MMIO input & 80×60 VRAM delta-rendering | [**▶ Run CPU**](https://sebiny12p.github.io/Portfolio/play/assembly-pong/) · [Repo](https://github.com/sebiny12p/The-Assembly-of-Pongs) |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sebiny12p/Portfolio/main/assets/railfinity.gif" width="48%" alt="Ratchet & Clank: Railfinity Gameplay" />
