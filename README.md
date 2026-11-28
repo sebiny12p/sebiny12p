@@ -2,10 +2,11 @@
 
 B.Sc. Computer Engineering student at **Politehnica University of Bucharest** (English-taught track) and indie developer behind **Sebiny Labs**. I build commercial and arcade games, real-time **C++20** simulations, and full-stack web software.
 
-- **Live Portfolio Website:** [sebiny12p.github.io/Portfolio](https://sebiny12p.github.io/Portfolio/) · [Portfolio Repo](https://github.com/sebiny12p/Portfolio)
-- **Shipped Commercial Game:** *Sebio* on [Steam](https://store.steampowered.com/app/3189190/Sebio/) · [itch.io](https://sebastian12p.itch.io/sebio/) · [Trailer](https://youtu.be/CZwlIhsXjdo)
+- **Portfolio:** [sebiny12p.github.io/Portfolio](https://sebiny12p.github.io/Portfolio/)
+- **Steam:** [Sebio](https://store.steampowered.com/app/3189190/Sebio/)
+- **Playfinder:** [playfinder.club](https://playfinder.club/)
 - **LinkedIn:** [Sebastian Paris](https://www.linkedin.com/in/sebastian-paris-6246813b8)
-- **Email:** sebinylabs@gmail.com
+- **Email:** [sebinylabs@gmail.com](mailto:sebinylabs@gmail.com)
 
 ---
 
@@ -19,16 +20,19 @@ B.Sc. Computer Engineering student at **Politehnica University of Bucharest** (E
 
 ### Featured Projects
 
-| Project | Stack | Highlights | Links |
+| Project | Stack | Highlights | Live / Source |
 | :--- | :--- | :--- | :--- |
-| **Sebio** | Unity, C#, Windows & Android | Commercial 2D platformer with local co-op & two story paths | [Steam](https://store.steampowered.com/app/3189190/Sebio/) · [Trailer](https://youtu.be/CZwlIhsXjdo) |
-| **Playfinder** | Node.js, Express, SQLite, Gemini API, SSE | 20k+ title cross-platform library aggregator (9 platforms), CIR deduplication, AI quests & SSE arcade | [Live Site](https://playfinder.club) |
-| **Ratchet & Clank: Railfinity** | C++20, Raylib 5.0, GLSL, WASM, NDK | `120 Hz` zero-alloc pools, custom GLSL ES shaders, 8 sectors, 3D Wardrobe | [**▶ Play**](https://sebiny12p.github.io/Portfolio/play/railfinity/) · [Arch](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity/blob/main/ARCHITECTURE.md) · [Repo](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity) · [v1.0](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity/releases/tag/v1.0) |
-| **Destiny: The Flappy Ghost** | C++20, Raylib 5.0, WASM, Android NDK | `120 Hz` deterministic `PCG32`, 8 biomes, 6 subclasses, Raid Bosses | [**▶ Play**](https://sebiny12p.github.io/Portfolio/play/flappy-ghost/) · [Arch](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost/blob/main/ARCHITECTURE.md) · [Repo](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost) · [v1.0](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost/releases/tag/v1.0) |
-| **Scrolls of Agora** | PostgreSQL 17, FastAPI, Docker | Multi-hub orderbook, `SELECT ... FOR UPDATE` concurrency, double-entry ledger | [Repo](https://github.com/sebiny12p/Scrolls-of-Agora) |
-| **The Assembly of Pongs** | 32-bit RISC Assembly (SCAT) | Pure assembly Pong with MMIO input & 80×60 VRAM delta-rendering | [**▶ Run CPU**](https://sebiny12p.github.io/Portfolio/play/assembly-pong/) · [Repo](https://github.com/sebiny12p/The-Assembly-of-Pongs) |
+| [**Sebio**](https://store.steampowered.com/app/3189190/Sebio/) | Unity, C# | Commercial 2D platformer on Windows & Android with local co-op and two story paths | [Steam&nbsp;Store](https://store.steampowered.com/app/3189190/Sebio/) |
+| [**Playfinder**](https://playfinder.club/) | Node.js, Express, SQLite, SSE | Cross-platform library aggregator across 9 storefronts with session matching & multiplayer arcade | [playfinder.club](https://playfinder.club/) |
+| [**Ratchet & Clank: Railfinity**](https://github.com/sebiny12p/Ratchet_and_Clank_Railfinity) | C++20, Raylib 5.0, GLSL, NDK | 120 Hz procedural 3D rail shooter with custom GLSL ES shaders, 8 sectors, and 3D Wardrobe | [Play&nbsp;in&nbsp;Browser](https://sebiny12p.github.io/Portfolio/play/railfinity/) |
+| [**Destiny: The Flappy Ghost**](https://github.com/sebiny12p/Destiny_The_Flappy_Ghost) | C++20, Raylib 5.0, NDK | 120 Hz arcade flight game across 8 biomes with 6 subclasses, combat drones, and raid bosses | [Play&nbsp;in&nbsp;Browser](https://sebiny12p.github.io/Portfolio/play/flappy-ghost/) |
+| [**Scrolls of Agora**](https://github.com/sebiny12p/Scrolls-of-Agora) | PostgreSQL 17, FastAPI, Docker | Multi-hub orderbook, row-locked concurrency engine, and double-entry financial ledger | [GitHub&nbsp;Repo](https://github.com/sebiny12p/Scrolls-of-Agora) |
+| [**The Assembly of Pongs**](https://github.com/sebiny12p/The-Assembly-of-Pongs) | 32-bit RISC Assembly | Retro arcade Pong written in pure assembly with MMIO input and 80×60 VRAM delta rendering | [Run&nbsp;in&nbsp;Browser](https://sebiny12p.github.io/Portfolio/play/assembly-pong/) |
+
+<br />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sebiny12p/Portfolio/main/assets/railfinity.gif" width="48%" alt="Ratchet & Clank: Railfinity Gameplay" />
-  <img src="https://raw.githubusercontent.com/sebiny12p/Portfolio/main/assets/flappy_ghost.gif" width="48%" alt="Destiny: The Flappy Ghost Gameplay" />
+  <a href="https://sebiny12p.github.io/Portfolio/play/railfinity/"><img src="https://raw.githubusercontent.com/sebiny12p/Portfolio/main/assets/railfinity.gif" width="48%" alt="Ratchet & Clank: Railfinity Gameplay" /></a>
+  &nbsp;
+  <a href="https://sebiny12p.github.io/Portfolio/play/flappy-ghost/"><img src="https://raw.githubusercontent.com/sebiny12p/Portfolio/main/assets/flappy_ghost.gif" width="48%" alt="Destiny: The Flappy Ghost Gameplay" /></a>
 </p>
